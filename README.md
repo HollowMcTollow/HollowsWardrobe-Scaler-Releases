@@ -2,7 +2,7 @@
 
 **Developer:** Hollow
 
-Compiled releases and the Dalamud repository manifest. The source code is private. Only Hollow can distribute this plugin.
+Compiled releases and the Dalamud repository manifest. The source code is private. Trust me its 100% made by gbt
 
 ## Install and update through Dalamud
 
