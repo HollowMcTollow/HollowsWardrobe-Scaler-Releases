@@ -17,6 +17,12 @@ Compiled releases and the Dalamud repository manifest. The source code is privat
 
 Requires Dalamud API 15, Glamourer, and Customize+ IPC 6.4 (or compatible 6.x); follow mode also requires Penumbra.
 
+## Version 1.0.2.0
+
+- Click **Open Guide** on any tab to open a simple, in-game guide with eight topics.
+- Larger section headings and separate panels for General's four setup steps make the full UI easier to read. Simple UI stays compact.
+- No changes to your existing presets, disclaimer acknowledgment, or automation timing.
+
 ## Version 1.0.1.2
 
 - **General → Template with no top:** choose Nothing only (default), Emperor's New Robe only, or Both. Existing users who want the previous behavior should select Both.
@@ -42,8 +48,9 @@ Use separate, non-overlapping Customize+ templates for top and skirt bones. Both
 
 ## Changelog
 
-Current version: **1.0.1.2**.
+Current version: **1.0.2.0**.
 
+- [1.0.2.0 — In-game guide and cleaner sections](CHANGELOG.md#1020--in-game-guide-and-cleaner-sections)
 - [1.0.1.2 — No-top detection choices and support contact](CHANGELOG.md#1012--no-top-detection-choices-and-support-contact)
 - [1.0.1.0 — One-time disclaimer and installed version](CHANGELOG.md#1010--one-time-disclaimer-and-installed-version)
 - [1.0 — Skirt Bones, Profiles, shared rules, themes and chat](CHANGELOG.md#1000--version-10)

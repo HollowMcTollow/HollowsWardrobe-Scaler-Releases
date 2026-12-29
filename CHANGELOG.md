@@ -2,6 +2,26 @@
 
 Changes to Hollows Wardrobe Scaler are listed here, newest version first. Private beta milestones are identified separately.
 
+## 1.0.2.0 — In-game guide and cleaner sections
+
+**Released:** December 29, 2026
+
+### Added
+
+- **Open Guide**, available from the main overview on every tab. Opens a separate, resizable, scrollable window so users can follow the guide alongside the settings.
+- Eight plain-language topics: first-time setup, no-top detection, Advanced tops, skirt bones, Follow Character Select+, editing another character, settings and chat, and troubleshooting. Use the topic dropdown or Previous / Next topic buttons.
+- The guide follows the selected color theme and does not change plugin settings or scaling.
+
+### Improved
+
+- All four General steps now have their own panels, with increased spacing.
+- Full UI section headings are 24% larger for readability. Simple UI keeps compact headings.
+- Existing presets, disclaimer acknowledgments, window identities, scaling behavior and automation timing are unchanged.
+
+### Verification
+
+189 regression checks passed. Compiled for Dalamud API 15 with zero warnings or errors; the in-game layout still needs live verification.
+
 ## 1.0.1.2 — No-top detection choices and support contact
 
 **Released:** December 29, 2026
