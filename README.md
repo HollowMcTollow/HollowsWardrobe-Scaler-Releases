@@ -2,7 +2,7 @@
 
 **Developer:** Hollow
 
-Compiled releases and the Dalamud repository manifest. The source code is private. Trust me its 100% made by gbt
+Compiled releases and the Dalamud repository manifest. The source code is private. Developed by Hollow with the assistance of ChatGPT. 100% vibe-coded. Intended only for Hollow and friends with her permission.
 
 ## Install and update through Dalamud
 
@@ -17,7 +17,13 @@ Compiled releases and the Dalamud repository manifest. The source code is privat
 
 Requires Dalamud API 15, Glamourer, and Customize+ IPC 6.4 (or compatible 6.x); follow mode also requires Penumbra.
 
-## Version 1.0
+## Version 1.0.1.0
+
+- New and existing installations must acknowledge a one-time disclaimer before the plugin resumes automation.
+- **Settings → About** shows the installed version, **Read Disclaimer**, and the original acknowledgment date/time.
+- Future updates retain the original acknowledgment; there is no reset option in the plugin.
+
+## Version 1.0 features
 
 - **Advanced → Tops**: assign clothing-specific scaling templates.
 - **Advanced → Skirt Bones**: assign skirt-only templates to dresses and leg-slot skirts, independently of top scaling.
@@ -29,8 +35,9 @@ Use separate, non-overlapping Customize+ templates for top and skirt bones. Both
 
 ## Changelog
 
-Current version: **1.0** (`1.0.0.0`).
+Current version: **1.0.1.0**.
 
+- [1.0.1.0 — One-time disclaimer and installed version](CHANGELOG.md#1010--one-time-disclaimer-and-installed-version)
 - [1.0 — Skirt Bones, Profiles, shared rules, themes and chat](CHANGELOG.md#1000--version-10)
 - [0.4.6.0 — Advanced top rules and full template library](CHANGELOG.md#0460)
 - [0.4.5.0 — Advanced tab (private beta)](CHANGELOG.md#0450)

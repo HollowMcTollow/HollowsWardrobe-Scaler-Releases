@@ -2,6 +2,21 @@
 
 Changes to Hollows Wardrobe Scaler are listed here, newest version first. Private beta milestones are identified separately.
 
+## 1.0.1.0 — One-time disclaimer and installed version
+
+**Released:** December 29, 2026
+
+### Added
+
+- First-launch disclaimer, including Hollow's private-distribution notice, development credit to ChatGPT, and the 100% vibe-coded statement. Existing installations also receive the disclaimer on their first launch after updating.
+- Explicit acknowledgment with an unchecked confirmation control. Automation waits until acknowledgment is successfully saved; existing profile settings are not reset.
+- **Settings → About:** installed assembly version, a **Read Disclaimer** button, and a read-only acknowledgment status and original date/time.
+- Installation-wide acknowledgment persists across future updates and character changes. Rereading the disclaimer or resetting appearance does not change it; there is no in-plugin reset. This local record is not tamper-proof or an access-control mechanism.
+
+### Verification
+
+166 automated checks cover existing rules and the new one-time acknowledgment logic, including save failure, repeated acknowledgment, and persistence on reload. Built for Dalamud API 15 with zero errors or warnings. In-game layout and behavior still require live verification.
+
 ## 1.0.0.0 — Version 1.0
 
 **Released:** December 29, 2026
