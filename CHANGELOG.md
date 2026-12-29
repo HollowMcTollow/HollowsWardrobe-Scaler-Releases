@@ -1,6 +1,18 @@
 # Changelog
 
-Changes to Hollows Wardrobe Scaler are listed here, newest version first. Private beta milestones are identified separately.
+Changes to Hollows Wardrobe Scaler are listed here, newest version first. Beta milestones are identified separately.
+
+## 1.1.0.0 — Top Exceptions, chat commands and animated decoration
+
+**Released:** December 29, 2026
+
+- Added `/wr` and equivalent subcommands under the existing `/wardrobescale` alias, including automation controls, refresh, status, tab navigation, guide and help.
+- Added Advanced → Top Exceptions and offline profile editing for selected tops that should use the no-top template.
+- Retained the original first-launch disclaimer, one-time acknowledgment and Settings controls, including prior acknowledgment dates. All new operational commands respect the acknowledgment gate.
+- Updated the in-game guide and description to include the new features and private-distribution notice.
+- Monochrome is the default for new installations and appearance resets. Existing installations retain their selected colors. Trans Pride is renamed Pink and Blue without changing its palette or saved identifier.
+- Added the supplied 49-frame animated GIF to the bottom of the welcome disclaimer and Settings → About. All frames and original timing are retained in one shared, display-sized texture atlas, requested only when visible. Playback pauses when neither image is visible.
+- Verification: 280 automated checks passed; actual configuration migration preserved all saved themes, acknowledgment dates and existing profile rules; compiled against Dalamud API 15 with zero warnings and errors. The package was checked for integrity. Live in-game testing has not been performed.
 
 ## 1.0.2.0 — In-game guide and cleaner sections
 

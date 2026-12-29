@@ -3,8 +3,8 @@
     "Author": "Hollow",
     "Name": "Hollows Wardrobe Scaler",
     "InternalName": "WardrobeScale",
-    "AssemblyVersion": "1.0.2.0",
-    "Description": "Private plugin by Hollow. Automate Customize+ top, dress and skirt-bone templates from Glamourer outfits. Configure profile-specific or shared rules, edit unloaded Character Select+ presets, and customize UI themes and local chat logging. Optional Character Select+ / Penumbra follow mode restores saved rules for the applied collection and active profile. Only Hollow can distribute this. If you have it, \"Your moms a hoe\".",
+    "AssemblyVersion": "1.1.0.0",
+    "Description": "Private plugin for Hollow and her friends. Distribution requires Hollow's permission. Developed by Hollow with the assistance of ChatGPT. Automatically switch Customize+ templates based on Glamourer outfits. Set up profile-specific or shared clothing and skirt rules, no-top exceptions, optional Character Select+ follow mode, local chat notifications, and custom UI themes. Includes an in-game guide and /wr commands.",
     "ApplicableVersion": "any",
     "Tags": [
       "glamourer",
@@ -22,12 +22,12 @@
     "Punchline": "Automatically switch Customize+ top and skirt-bone templates with Glamourer outfits.",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/releases/1.0.2.0/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/releases/1.0.2.0/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/releases/1.0.2.0/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/releases/1.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/releases/1.1.0.0/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/releases/1.1.0.0/latest.zip",
     "TestingAssemblyVersion": null,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1798539558"
+    "LastUpdate": "1798541716"
   }
 ]
