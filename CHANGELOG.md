@@ -2,6 +2,21 @@
 
 Changes to Hollows Wardrobe Scaler are listed here, newest version first. Private beta milestones are identified separately.
 
+## 1.0.1.2 — No-top detection choices and support contact
+
+**Released:** December 29, 2026
+
+### Added / changed
+
+- **General → Template with no top** now has a **What counts as no top?** dropdown: Nothing only (default), Emperor's New Robe only, or Both.
+- **Profiles** supports the same preference for unloaded Character Select+ collection/profile presets. The choice persists independently per profile; existing configurations with no saved preference use Nothing only. Select Both to retain the behavior of 1.0.1.0. Unselected built-in items use the clothed template. Extra invisible tops and independent skirt-bone rules remain unchanged.
+- The main window title now displays the installed version automatically while preserving its saved window identity.
+- Support contact **Hollow - Narastu** appears directly below Installed version in Settings and at the bottom of the disclaimer. Existing acknowledgment remains valid.
+
+### Verification
+
+189 automated checks passed, including all three detection choices, legacy defaults, profile switching, offline editing, and unchanged skirt behavior. Compiled for Dalamud API 15 with zero warnings or errors. In-game UI and switching still require live verification. Version number chosen by Hollow.
+
 ## 1.0.1.0 — One-time disclaimer and installed version
 
 **Released:** December 29, 2026
