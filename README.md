@@ -19,8 +19,10 @@ Requires Dalamud API 15, Glamourer, and Customize+ IPC 6.4 (or compatible 6.x); 
 
 ## Changelog
 
-Current version: **0.4.4.0**.
+Current version: **0.4.6.0**.
 
+- [0.4.6.0 — Advanced top rules and full template library](CHANGELOG.md#0460)
+- [0.4.5.0 — Advanced tab (private beta)](CHANGELOG.md#0450)
 - [0.4.4.0 — Settings UI refresh](CHANGELOG.md#0440)
 - [0.4.3.0 — First public repository release](CHANGELOG.md#0430)
 
