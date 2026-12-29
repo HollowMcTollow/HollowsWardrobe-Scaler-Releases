@@ -2,6 +2,47 @@
 
 Changes to Hollows Wardrobe Scaler are listed here, newest version first. Private beta milestones are identified separately.
 
+## 1.0.0.0 — Version 1.0
+
+**Released:** December 29, 2026
+
+The first full release, promoted from Hollow's approved 0.4.7.4 beta.
+
+### Added
+
+- **Advanced → Skirt Bones:** independent scaling templates for body-slot dresses and leg-slot skirts. Matching dress rules take precedence; normal top scaling and the selected skirt template can run simultaneously.
+- **Profiles:** configure rules for unloaded Character Select+ characters, including defaults, invisible tops, skirt rules and optional Customize+ source mappings. Save without applying live scaling.
+- **Shared clothing rules:** choose **Apply to all characters** for top and skirt rules. Shared rules use verified template IDs; local overrides take precedence for the same equipment slot.
+- **Settings:** local chat logger, seven UI themes (Violet, Monotone, Trans Pride, Ocean, Rose, Forest, White & Gold), and Simple UI.
+- **Chat notifications:** successful top and skirt template changes appear locally with a pink plugin prefix and light-blue template name.
+
+### Improved
+
+- Separate Tops and Skirt Bones sections in Advanced, searchable item and template selectors, refreshed template libraries and live attachment checks before saving.
+- Safe handling of missing skirt attachments or leg-slot data, and independent preservation of top and skirt targets.
+- Existing settings, internal plugin name, command, and custom repository URL are unchanged.
+
+### Verification
+
+158 automated checks passed; the API 15 release build completed with zero errors or warnings. Hollow approved the tested beta for publication. Exhaustive in-game compatibility and performance have not been independently benchmarked.
+
+### Versioning
+
+- Patches: `1.0.0.1`, `1.0.0.2`, etc.
+- Small features: `1.0.1.0`, `1.0.2.0`, etc.
+- Major feature updates: `1.1.0.0`, `1.2.0.0`, etc.
+- Reset lower-order numbers when a higher-order number increments.
+
+## Private beta milestones included in 1.0
+
+- **0.4.7.0** — Local chat notifications for successful changes.
+- **0.4.7.1** — Pink plugin prefix and light-blue template names.
+- **0.4.7.2** — Settings tab, themes and Simple UI.
+- **0.4.7.3** — Profiles editor, shared clothing rules and White & Gold theme.
+- **0.4.7.4** — Dress and leg-slot skirt-bone automation.
+
+These builds were distributed privately for testing, not published as individual installer versions.
+
 ## 0.4.6.0
 
 **Released:** December 29, 2026

@@ -13,14 +13,25 @@ Compiled releases and the Dalamud repository manifest. The source code is privat
    `https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/repo.json`
 
 4. Open `/xlplugins`, find **Hollows Wardrobe Scaler**, and install. Use `/wardrobescale` to configure the plugin.
-5. Future published updates appear in the Dalamud plugin installer.
+5. Future published updates appear in the Dalamud plugin installer. Existing installations update normally; no new repository URL is needed.
 
 Requires Dalamud API 15, Glamourer, and Customize+ IPC 6.4 (or compatible 6.x); follow mode also requires Penumbra.
 
+## Version 1.0
+
+- **Advanced → Tops**: assign clothing-specific scaling templates.
+- **Advanced → Skirt Bones**: assign skirt-only templates to dresses and leg-slot skirts, independently of top scaling.
+- **Profiles**: edit unloaded Character Select+ presets, with optional source mapping.
+- **Settings**: chat logger, seven themes and Simple UI.
+- **Apply to all characters**: share a compatible rule, with profile-specific exceptions.
+
+Use separate, non-overlapping Customize+ templates for top and skirt bones. Both default top templates must still be configured before starting automation.
+
 ## Changelog
 
-Current version: **0.4.6.0**.
+Current version: **1.0** (`1.0.0.0`).
 
+- [1.0 — Skirt Bones, Profiles, shared rules, themes and chat](CHANGELOG.md#1000--version-10)
 - [0.4.6.0 — Advanced top rules and full template library](CHANGELOG.md#0460)
 - [0.4.5.0 — Advanced tab (private beta)](CHANGELOG.md#0450)
 - [0.4.4.0 — Settings UI refresh](CHANGELOG.md#0440)
