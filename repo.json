@@ -3,7 +3,7 @@
     "Author": "Hollow",
     "Name": "Hollows Wardrobe Scaler",
     "InternalName": "WardrobeScale",
-    "AssemblyVersion": "0.4.3.0",
+    "AssemblyVersion": "0.4.4.0",
     "Description": "Private plugin by Hollow. Select any Customize+ profile, choose its visible-top template, and browse all saved Customize+ templates for the no-top rule. Optional Character Select+ / Penumbra follow mode restores saved rules for the applied collection and active profile. Only Hollow can distribute this. If you have it, \"Your moms a hoe\".",
     "ApplicableVersion": "any",
     "Tags": [
@@ -22,12 +22,12 @@
     "Punchline": "Switch Customize+ templates automatically when you change your Glamourer top.",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/releases/0.4.3.0/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/releases/0.4.3.0/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/releases/0.4.3.0/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/releases/0.4.4.0/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/releases/0.4.4.0/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/releases/0.4.4.0/latest.zip",
     "TestingAssemblyVersion": null,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1798526501"
+    "LastUpdate": "1798526934"
   }
 ]

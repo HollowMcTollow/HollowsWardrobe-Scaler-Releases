@@ -17,4 +17,4 @@ Compiled releases and the Dalamud repository manifest. The source code is privat
 
 Requires Dalamud API 15, Glamourer, and Customize+ IPC 6.4 (or compatible 6.x); follow mode also requires Penumbra.
 
-Current version: **0.4.3.0**.
+Current version: **0.4.4.0**.
