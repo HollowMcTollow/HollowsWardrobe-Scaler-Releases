@@ -17,6 +17,14 @@ Compiled releases and the Dalamud repository manifest. The source code is privat
 
 Requires Dalamud API 15, Glamourer, and Customize+ IPC 6.4 (or compatible 6.x); follow mode also requires Penumbra.
 
+## Version 1.1.1.0
+
+- **Advanced → Tops:** new tops reuse the last deliberately selected or saved template, making it quicker to create several top rules using the same template.
+- Existing rules show their own saved template and scope. Sticky selection is separate for each character, profile and collection while the plugin is loaded; each save still rechecks template attachment.
+- All other features and chat commands remain unchanged from 1.1.0.0.
+
+293 automated checks passed; compiled with zero errors or warnings. Live in-game testing is pending.
+
 ## Version 1.1.0.0
 
 - **Advanced → Top Exceptions:** choose specific clothing items that should use your configured no-top template. This affects only the selected items and is saved per profile. Exceptions can also be edited for unloaded Character Select+ profiles.
@@ -58,8 +66,9 @@ Use separate, non-overlapping Customize+ templates for top and skirt bones. Both
 
 ## Changelog
 
-Current version: **1.1.0.0**.
+Current version: **1.1.1.0**.
 
+- [1.1.1.0 — Remember Advanced top template](CHANGELOG.md#1110--remember-advanced-top-template)
 - [1.1.0.0 — Top Exceptions, chat commands and animated decoration](CHANGELOG.md#1100--top-exceptions-chat-commands-and-animated-decoration)
 - [1.0.2.0 — In-game guide and cleaner sections](CHANGELOG.md#1020--in-game-guide-and-cleaner-sections)
 - [1.0.1.2 — No-top detection choices and support contact](CHANGELOG.md#1012--no-top-detection-choices-and-support-contact)
