@@ -34,8 +34,8 @@
     "Author": "Hollow",
     "Name": "Hollows Venue Automation",
     "InternalName": "VenueAutomation",
-    "AssemblyVersion": "0.1.1.0",
-    "Description": "Private plugin for Hollow and friends. Distribution requires Hollow's permission. Developed with the assistance of ChatGPT. Configure house-specific Honorific, Moodles and native game macro timing with explicit manual starts and location safety guards.",
+    "AssemblyVersion": "0.1.3.1",
+    "Description": "Private plugin for Hollow and friends. Distribution requires Hollow's permission. Developed with the assistance of ChatGPT. Configure house-specific Honorific, Moodles and native game macro timing with explicit manual starts and location safety guards and queued arrival greetings.",
     "ApplicableVersion": "any",
     "Tags": [
       "venue",
@@ -49,15 +49,15 @@
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "Punchline": "Saved venue presets, automatic titles and Moodles, and main-house macro timers.",
+    "Punchline": "Saved venue presets, automatic titles and Moodles, main-house macro timers, and arrival greetings.",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/HollowMcTollow/Hollows-Venue-Automation",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/HollowMcTollow/Hollows-Venue-Automation/main/releases/0.1.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/HollowMcTollow/Hollows-Venue-Automation/main/releases/0.1.1.0/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/HollowMcTollow/Hollows-Venue-Automation/main/releases/0.1.1.0/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/HollowMcTollow/Hollows-Venue-Automation/main/releases/0.1.3.1/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/HollowMcTollow/Hollows-Venue-Automation/main/releases/0.1.3.1/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/HollowMcTollow/Hollows-Venue-Automation/main/releases/0.1.3.1/latest.zip",
     "TestingAssemblyVersion": null,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1798868286"
+    "LastUpdate": "1798881532"
   }
 ]
