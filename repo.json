@@ -29,5 +29,35 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "LastUpdate": "1798867481"
+  },
+  {
+    "Author": "Hollow",
+    "Name": "Hollows Venue Automation",
+    "InternalName": "VenueAutomation",
+    "AssemblyVersion": "0.1.1.0",
+    "Description": "Private plugin for Hollow and friends. Distribution requires Hollow's permission. Developed with the assistance of ChatGPT. Configure house-specific Honorific, Moodles and native game macro timing with explicit manual starts and location safety guards.",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "venue",
+      "honorific",
+      "moodles",
+      "macros",
+      "automation"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Saved venue presets, automatic titles and Moodles, and main-house macro timers.",
+    "AcceptsFeedback": true,
+    "RepoUrl": "https://github.com/HollowMcTollow/Hollows-Venue-Automation",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/HollowMcTollow/Hollows-Venue-Automation/main/releases/0.1.1.0/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/HollowMcTollow/Hollows-Venue-Automation/main/releases/0.1.1.0/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/HollowMcTollow/Hollows-Venue-Automation/main/releases/0.1.1.0/latest.zip",
+    "TestingAssemblyVersion": null,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": "1798868286"
   }
 ]
