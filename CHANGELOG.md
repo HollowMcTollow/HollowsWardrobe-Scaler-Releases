@@ -1,6 +1,22 @@
 # Changelog
 
-Changes to Hollows Wardrobe Scaler are listed here, newest version first. Beta milestones are identified separately.
+Changes to Wardrobe/Venue Helper (formerly Hollows Wardrobe Scaler) are listed here, newest version first. Beta milestones are identified separately.
+
+## 1.2.0.0 — Wardrobe/Venue Helper and Venue Automation
+
+**Released:** January 1, 2027
+
+- New dedicated Venue Automation tab, off by default and separate from clothing automation. Multiple per-character house addresses, manual address entry or capture from a house interior.
+- Read saved Honorific titles and all saved Moodles through their IPC catalogs; searchable, multi-select Moodles, explicit save, optional chat logs and /wr venue.
+- Debounced interior housing detection ignores private-room identity. Entry applies temporary effects; exit or disable restores normal title selection and removes only newly applied venue Moodles, without refreshing pre-existing statuses.
+- Reject unsafe sticky and chained Moodles; persist recovery per character before applying effects and retry cleanup if an IPC dependency is unavailable.
+- Revised beta: fix Moodles catalogs and active-status reads to decode Dalamud's serialized ValueTuple data rather than expecting a native tuple. Missing safety metadata remains visible but cannot be selected.
+- Revised preset beta: read saved Moodle presets, use native entry and restore presets, and explicitly opt into replacing non-preset statuses. Individual Moodle mode remains available. Saved Venues now has a separate visible Edit/Remove panel.
+- After a room transition, check once for missing venue Moodles and restore only missing statuses (or use an Ignore Existing preset). Keep the existing working Honorific session.
+- Renamed the displayed plugin, chat prefix, guide and disclaimer to Wardrobe/Venue Helper. The internal plugin ID, settings, commands and repository URL are unchanged.
+- Added a prominently enlarged Sticky warning above the Moodle preset controls, including in Simple UI. Sticky and locked protections remain intact.
+- Hollow confirmed the preceding Venue Automation beta working in-game after disabling Sticky on statuses that needed removal.
+- Verification: 361 automated checks passed. Compiled against Dalamud API 15 with zero warnings or errors; verified the packaged DLL and manifest. The final display-name and warning changes have not been hand-tested in-game.
 
 ## 1.1.2.0 — Bulk change saved top templates
 

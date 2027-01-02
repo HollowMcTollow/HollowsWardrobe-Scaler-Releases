@@ -1,4 +1,4 @@
-# Hollows Wardrobe Scaler
+# Wardrobe/Venue Helper
 
 **Developer:** Hollow
 
@@ -12,10 +12,26 @@ Compiled releases and the Dalamud repository manifest. The source code is privat
 
    `https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/repo.json`
 
-4. Open `/xlplugins`, find **Hollows Wardrobe Scaler**, and install. Use `/wr` or `/wardrobescale` to configure the plugin.
+4. Open `/xlplugins`, find **Wardrobe/Venue Helper**, and install. Use `/wr` or `/wardrobescale` to configure the plugin.
 5. Future published updates appear in the Dalamud plugin installer. Existing installations update normally; no new repository URL is needed.
 
 Requires Dalamud API 15, Glamourer, and Customize+ IPC 6.4 (or compatible 6.x); follow mode also requires Penumbra.
+
+## Version 1.2.0.0 — Venue Automation
+
+Formerly **Hollows Wardrobe Scaler**. The display name has changed to **Wardrobe/Venue Helper**, but the existing repository URL, plugin ID, commands, saved settings and disclaimer acknowledgment remain the same.
+
+- **Venue Automation:** save multiple house addresses per character and edit or remove them from the Saved Venues section.
+- Automatically apply a saved Honorific and a Moodle preset (or individual Moodles) upon entering the house.
+- Restore your normal Honorific selection and chosen Moodle preset when leaving the house or turning venue automation off.
+- Private rooms count as part of the same estate. The plugin checks once after a room transition to recover missing venue Moodles.
+- Optional, explicitly confirmed Replace All behavior for removable Moodles. Venue Automation is off by default and independent of clothing automation.
+- **Important:** Disable Sticky in Moodles for any status you want Venue Automation to automatically remove or replace. Locked statuses may still remain. The in-game warning uses larger text.
+- Honorific IPC 3.2 and Moodles IPC 4 are needed for their respective integrations. Use `/wr venue` or open the Venue Automation tab.
+
+Hollow confirmed the preceding venue beta working in-game after disabling Sticky on the affected Moodles.
+
+361 automated checks passed. Compiled against Dalamud API 15 with zero warnings or errors; verified the packaged DLL and manifest. The final display-name and warning changes have not been hand-tested in-game.
 
 ## Version 1.1.2.0
 
@@ -24,7 +40,7 @@ Requires Dalamud API 15, Glamourer, and Customize+ IPC 6.4 (or compatible 6.x); 
 - The plugin verifies the confirmed rule snapshot and live template attachment again before saving. A stale confirmation cancels instead of changing a different context.
 - Updated the in-game guide. No configuration migration or command changes.
 
-312 automated checks passed; compiled against Dalamud API 15 with zero errors or warnings. Package verified; live in-game testing pending.
+312 automated checks passed; compiled against Dalamud API 15 with zero errors or warnings. Package verified; Hollow confirmed it working in-game.
 
 ## Version 1.1.1.0
 
@@ -75,8 +91,10 @@ Use separate, non-overlapping Customize+ templates for top and skirt bones. Both
 
 ## Changelog
 
-Current version: **1.1.1.0**.
+Current version: **1.2.0.0**.
 
+- [1.2.0.0 — Wardrobe/Venue Helper and Venue Automation](CHANGELOG.md#1200--wardrobevenue-helper-and-venue-automation)
+- [1.1.2.0 — Bulk change saved top templates](CHANGELOG.md#1120--bulk-change-saved-top-templates)
 - [1.1.1.0 — Remember Advanced top template](CHANGELOG.md#1110--remember-advanced-top-template)
 - [1.1.0.0 — Top Exceptions, chat commands and animated decoration](CHANGELOG.md#1100--top-exceptions-chat-commands-and-animated-decoration)
 - [1.0.2.0 — In-game guide and cleaner sections](CHANGELOG.md#1020--in-game-guide-and-cleaner-sections)
