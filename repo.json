@@ -3,7 +3,7 @@
     "Author": "Hollow",
     "Name": "Hollows Wardrobe Scaler",
     "InternalName": "WardrobeScale",
-    "AssemblyVersion": "1.1.1.0",
+    "AssemblyVersion": "1.1.2.0",
     "Description": "Private plugin for Hollow and her friends. Distribution requires Hollow's permission. Developed by Hollow with the assistance of ChatGPT. Automatically switch Customize+ templates based on Glamourer outfits. Set up profile-specific or shared clothing and skirt rules, no-top exceptions, optional Character Select+ follow mode, local chat notifications, and custom UI themes. Includes an in-game guide and /wr commands.",
     "ApplicableVersion": "any",
     "Tags": [
@@ -22,12 +22,12 @@
     "Punchline": "Automatically switch Customize+ top and skirt-bone templates with Glamourer outfits.",
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/releases/1.1.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/releases/1.1.1.0/latest.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/releases/1.1.1.0/latest.zip",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/releases/1.1.2.0/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/releases/1.1.2.0/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/releases/1.1.2.0/latest.zip",
     "TestingAssemblyVersion": null,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": "1798545879"
+    "LastUpdate": "1798860299"
   }
 ]

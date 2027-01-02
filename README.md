@@ -17,13 +17,22 @@ Compiled releases and the Dalamud repository manifest. The source code is privat
 
 Requires Dalamud API 15, Glamourer, and Customize+ IPC 6.4 (or compatible 6.x); follow mode also requires Penumbra.
 
+## Version 1.1.2.0
+
+- **Advanced → Tops → Change all saved top templates:** choose a different attached Customize+ template, press **Change all saved tops...**, review the affected count and profile/collection, and confirm or cancel.
+- Only existing profile-specific top rules in the selected profile or collection change. Shared rules, other characters/collections, General, Top Exceptions and Skirt Bones remain untouched.
+- The plugin verifies the confirmed rule snapshot and live template attachment again before saving. A stale confirmation cancels instead of changing a different context.
+- Updated the in-game guide. No configuration migration or command changes.
+
+312 automated checks passed; compiled against Dalamud API 15 with zero errors or warnings. Package verified; live in-game testing pending.
+
 ## Version 1.1.1.0
 
 - **Advanced → Tops:** new tops reuse the last deliberately selected or saved template, making it quicker to create several top rules using the same template.
 - Existing rules show their own saved template and scope. Sticky selection is separate for each character, profile and collection while the plugin is loaded; each save still rechecks template attachment.
 - All other features and chat commands remain unchanged from 1.1.0.0.
 
-293 automated checks passed; compiled with zero errors or warnings. Live in-game testing is pending.
+293 automated checks passed; compiled with zero errors or warnings. Hollow confirmed this version working in-game.
 
 ## Version 1.1.0.0
 

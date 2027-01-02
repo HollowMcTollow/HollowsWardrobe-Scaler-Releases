@@ -2,6 +2,16 @@
 
 Changes to Hollows Wardrobe Scaler are listed here, newest version first. Beta milestones are identified separately.
 
+## 1.1.2.0 — Bulk change saved top templates
+
+**Released:** January 1, 2027
+
+- Added Advanced → Tops → Change all saved top templates: choose an attached replacement, review the exact count and selected profile/collection, then confirm or cancel.
+- Only existing local top mappings that actually differ are replaced. Shared rules, other characters and saved profiles, General, exceptions and skirt rules remain unchanged.
+- Stale rule snapshots, switched contexts and missing template attachments reject the operation; a save failure restores the original mapping in memory.
+- Updated the in-game guide and added isolation, no-op, replay, attachment, context-switch and save-failure tests.
+- Verification: 312 automated checks passed; compiled against Dalamud API 15 with zero warnings and errors. Package DLL and manifest versions verified. Live in-game testing pending.
+
 ## 1.1.1.0 — Remember Advanced top template
 
 **Released:** December 29, 2026
@@ -11,7 +21,7 @@ Changes to Hollows Wardrobe Scaler are listed here, newest version first. Beta m
 - Draft memory is separate by character, Customize+ profile and collection while the plugin is loaded; returning to a context restores its remembered choice.
 - Every save still checks live attachment and No-top Exception rules. No rules are created automatically.
 - The editor briefly locks during a pending attachment check so rapid selection cannot change the scope of another draft.
-- Verification: 293 automated checks passed; build for Dalamud API 15 completed with zero warnings or errors. Package integrity verified. In-game testing pending.
+- Verification: 293 automated checks passed; build for Dalamud API 15 completed with zero warnings or errors. Package integrity verified. Hollow confirmed this version working in-game.
 
 ## 1.1.0.0 — Top Exceptions, chat commands and animated decoration
 
