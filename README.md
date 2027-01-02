@@ -1,4 +1,4 @@
-# Wardrobe/Venue Helper
+# Hollows Personal Wardrobe Scaler
 
 **Developer:** Hollow
 
@@ -12,12 +12,21 @@ Compiled releases and the Dalamud repository manifest. The source code is privat
 
    `https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/repo.json`
 
-4. Open `/xlplugins`, find **Wardrobe/Venue Helper**, and install. Use `/wr` or `/wardrobescale` to configure the plugin.
+4. Open `/xlplugins`, find **Hollows Personal Wardrobe Scaler**, and install. Use `/wr` or `/wardrobescale` to configure the plugin.
 5. Future published updates appear in the Dalamud plugin installer. Existing installations update normally; no new repository URL is needed.
 
 Requires Dalamud API 15, Glamourer, and Customize+ IPC 6.4 (or compatible 6.x); follow mode also requires Penumbra.
 
-## Version 1.2.0.0 — Venue Automation
+## Version 1.2.2.0 — Standalone Wardrobe Scaler
+
+- Renamed the plugin to **Hollows Personal Wardrobe Scaler** and separated venue automation into its own plugin, **Hollows Venue Automation**.
+- Restored the tested wardrobe-only implementation: General, Advanced (Tops, Skirt Bones, Top Exceptions), Profiles and Settings; remembered top template selection and profile-specific bulk changes remain available.
+- Removed the venue tabs, Honorific/Moodles automation, macro scheduler and venue commands from Wardrobe Scaler. Legacy venue and macro JSON is retained only for import by the standalone plugin; it does not run in this plugin.
+- Kept the existing `WardrobeScale` internal ID, custom repository URL, clothing rules, `/wr` and `/wardrobescale` commands, themes and one-time disclaimer acknowledgment.
+- If updating from the combined plugin while venue automation is active, first stop venue automation and restore your normal Honorific/Moodles; install the separate venue plugin only when available to you.
+- Verification: 312 automated wardrobe checks passed; packaged DLL version 1.2.2.0, Dalamud API 15 and package SHA-256 verified against the recorded build. Hollow confirmed the exact split build working in-game.
+
+## Version 1.2.0.0 — Venue Automation (previous combined release)
 
 Formerly **Hollows Wardrobe Scaler**. The display name has changed to **Wardrobe/Venue Helper**, but the existing repository URL, plugin ID, commands, saved settings and disclaimer acknowledgment remain the same.
 
@@ -91,7 +100,9 @@ Use separate, non-overlapping Customize+ templates for top and skirt bones. Both
 
 ## Changelog
 
-Current version: **1.2.0.0**.
+Current version: **1.2.2.0**.
+
+- [1.2.2.0 — Hollows Personal Wardrobe Scaler (standalone)](CHANGELOG.md#1220--hollows-personal-wardrobe-scaler-standalone)
 
 - [1.2.0.0 — Wardrobe/Venue Helper and Venue Automation](CHANGELOG.md#1200--wardrobevenue-helper-and-venue-automation)
 - [1.1.2.0 — Bulk change saved top templates](CHANGELOG.md#1120--bulk-change-saved-top-templates)
