@@ -19,6 +19,15 @@ Compiled Wardrobe Scaler releases and the shared Dalamud repository manifest for
 
 Wardrobe Scaler requires Dalamud API 15, Glamourer, and Customize+ IPC 6.4 (or compatible 6.x); follow mode also requires Penumbra. See the Venue Automation repository for its separate requirements and changelog.
 
+## Version 1.2.3.0 — Copy saved profiles
+
+- In **Profiles**, select the destination Character Select+ character, Penumbra collection, and normal Customize+ profile first. In **Copy saved profile**, choose an existing saved Wardrobe Scaler profile (including the current profile or saved manual profiles).
+- Choose General, Advanced Tops, Top Exceptions, or Skirt Bones independently. Preview the resulting rule counts and confirm before replacing any selected sections.
+- Check exact template attachments on the destination. If templates are missing or rules conflict, use **Copy into editor (review before saving)**, adjust the rules, then save. No incompatible copy is saved.
+- Copy saves only the selected unloaded collection/profile. Source rules, unchecked sections, global shared rules, existing collection mappings and live appearance remain unchanged. Copy does not create or modify Customize+ templates.
+- The in-game guide explains the new workflow. No new dependencies, configuration migrations, or command changes.
+- Verification: 332 automated wardrobe checks passed (20 new). Windows release build and DLL/manifest version checks passed against Dalamud API 15. Live in-game testing of this update is pending.
+
 ## Version 1.2.2.0 — Standalone Wardrobe Scaler
 
 - Renamed the plugin to **Hollows Personal Wardrobe Scaler** and separated venue automation into its own plugin, **Hollows Venue Automation**.
@@ -102,7 +111,9 @@ Use separate, non-overlapping Customize+ templates for top and skirt bones. Both
 
 ## Changelog
 
-Current version: **1.2.2.0**.
+Current version: **1.2.3.0**.
+
+- [1.2.3.0 — Copy saved wardrobe profiles](CHANGELOG.md#1230--copy-saved-wardrobe-profiles)
 
 - [1.2.2.0 — Hollows Personal Wardrobe Scaler (standalone)](CHANGELOG.md#1220--hollows-personal-wardrobe-scaler-standalone)
 
