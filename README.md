@@ -2,7 +2,7 @@
 
 **Developer:** Hollow
 
-Compiled releases and the Dalamud repository manifest. The source code is private. Developed by Hollow with the assistance of ChatGPT. 100% vibe-coded. Intended only for Hollow and friends with her permission.
+Compiled Wardrobe Scaler releases and the shared Dalamud repository manifest for both of Hollow's plugins. The source code is private. Developed by Hollow with the assistance of ChatGPT. 100% vibe-coded. Intended only for Hollow and friends with her permission.
 
 ## Install and update through Dalamud
 
@@ -12,10 +12,12 @@ Compiled releases and the Dalamud repository manifest. The source code is privat
 
    `https://raw.githubusercontent.com/HollowMcTollow/HollowsWardrobe-Scaler-Releases/main/repo.json`
 
-4. Open `/xlplugins`, find **Hollows Personal Wardrobe Scaler**, and install. Use `/wr` or `/wardrobescale` to configure the plugin.
-5. Future published updates appear in the Dalamud plugin installer. Existing installations update normally; no new repository URL is needed.
+4. Open `/xlplugins` and install either or both plugins:
+   - **Hollows Personal Wardrobe Scaler** — `/wr` or `/wardrobescale`.
+   - **[Hollows Venue Automation](https://github.com/HollowMcTollow/Hollows-Venue-Automation)** — `/venue`.
+5. Future published updates appear in the Dalamud plugin installer. Existing installations update normally; no new repository URL is needed. Venue Automation has its own independent releases and source repository. Use only the shared link above to avoid duplicate plugin entries.
 
-Requires Dalamud API 15, Glamourer, and Customize+ IPC 6.4 (or compatible 6.x); follow mode also requires Penumbra.
+Wardrobe Scaler requires Dalamud API 15, Glamourer, and Customize+ IPC 6.4 (or compatible 6.x); follow mode also requires Penumbra. See the Venue Automation repository for its separate requirements and changelog.
 
 ## Version 1.2.2.0 — Standalone Wardrobe Scaler
 
